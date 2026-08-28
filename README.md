@@ -16,7 +16,8 @@ or the outbound never operates.
 
 **Waveparticle**
 - Suchir Vangaveeti — vangaveeti.v@northeastern.edu
-- _teammate_ — _email_
+- Uryaswi Bhowmick — uryaswibhowmick@gmail.com
+- Yue Li — liyue0021@gmail.com
 
 ## Run it
 
