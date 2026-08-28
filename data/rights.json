@@ -1,0 +1,109 @@
+{
+  "verifiedOn": "2026-08-27",
+  "note": "Curated by hand, not model-generated. Every entitlement carries a citation. Language models confidently assert withdrawn or not-yet-effective rules here, so this file is the only source the app is allowed to use.",
+  "jurisdictions": [
+    {
+      "id": "us",
+      "label": "United States (DOT)",
+      "appliesWhen": "Any flight to, from, or within the United States, on any airline.",
+      "status": "in-force",
+      "entitlements": [
+        {
+          "trigger": "Your flight is cancelled and you choose not to travel on a rebooking",
+          "entitlement": "Automatic cash refund of the unused ticket, in the original form of payment. Airlines must issue it without you asking — within 7 business days for credit card purchases, 20 calendar days otherwise.",
+          "citation": "DOT Final Rule, Refunds and Other Consumer Protections (effective 28 Oct 2024)",
+          "sourceUrl": "https://www.transportation.gov/briefing-room/biden-harris-administration-announces-final-rule-requiring-automatic-refunds-airline"
+        },
+        {
+          "trigger": "Your flight is significantly changed and you decline the change",
+          "entitlement": "Same automatic refund. 'Significant' means departure or arrival moves by more than 3 hours domestically, or more than 6 hours internationally — also a change of origin/destination airport, added connections, or a downgrade in class.",
+          "citation": "DOT Final Rule, Refunds and Other Consumer Protections (effective 28 Oct 2024)",
+          "sourceUrl": "https://www.transportation.gov/briefing-room/biden-harris-administration-announces-final-rule-requiring-automatic-refunds-airline"
+        },
+        {
+          "trigger": "Your checked bag is delayed",
+          "entitlement": "Refund of the checked-bag fee if the bag isn't delivered within 12 hours of a domestic arrival (15–30 hours international), provided you file a mishandling report.",
+          "citation": "DOT Final Rule, Refunds and Other Consumer Protections (effective 28 Oct 2024)",
+          "sourceUrl": "https://www.transportation.gov/briefing-room/fact-sheet-biden-harris-administration-announces-rules-deliver-automatic-refunds-and"
+        },
+        {
+          "trigger": "Your flight is merely delayed and you still fly",
+          "entitlement": "NOTHING is federally guaranteed. There is no US equivalent of EU261 cash compensation. Meals, hotels and rebooking are voluntary commitments that vary by airline — DOT publishes what each one has promised on its Airline Customer Service Dashboard, and those promises are enforceable once made.",
+          "citation": "No federal delay-compensation rule exists; DOT withdrew its proposed rulemaking",
+          "sourceUrl": "https://www.transportation.gov/airconsumer/airline-customer-service-dashboard",
+          "emphasis": true
+        }
+      ],
+      "pending": [
+        {
+          "what": "'Refund III' rulemaking would redefine what counts as a cancellation for refund purposes.",
+          "status": "Not final as of 27 Aug 2026 — DOT had targeted 30 Jun 2026. Current rules are unchanged until it lands.",
+          "sourceUrl": "https://www.federalregister.gov/documents/2025/12/05/2025-22140/airline-refunds-and-other-consumer-protections"
+        }
+      ]
+    },
+    {
+      "id": "eu",
+      "label": "European Union (EU261)",
+      "appliesWhen": "Departing any EU airport on any airline, or arriving in the EU on an EU-based airline.",
+      "status": "in-force",
+      "entitlements": [
+        {
+          "trigger": "You arrive 3+ hours late, or your flight is cancelled with less than 14 days' notice",
+          "entitlement": "€250 for flights up to 1,500 km · €400 for intra-EU over 1,500 km and other flights 1,500–3,500 km · €600 for flights over 3,500 km. Paid in cash — a voucher is only valid if you agree to it in writing.",
+          "citation": "Regulation (EC) No 261/2004, Articles 5–7",
+          "sourceUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32004R0261"
+        },
+        {
+          "trigger": "You're stuck waiting, whatever the cause",
+          "entitlement": "Right to care, independent of compensation: meals and refreshments proportionate to the wait, two phone calls or emails, and hotel accommodation plus transfers if an overnight stay becomes necessary.",
+          "citation": "Regulation (EC) No 261/2004, Article 9",
+          "sourceUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32004R0261"
+        },
+        {
+          "trigger": "The airline blames weather, strikes or air traffic control",
+          "entitlement": "Compensation can be refused for genuine 'extraordinary circumstances' — but the duty of care (meals, hotel) still applies, and routine technical faults do not qualify.",
+          "citation": "Regulation (EC) No 261/2004, Article 5(3)",
+          "sourceUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32004R0261"
+        }
+      ],
+      "pending": [
+        {
+          "what": "EU261 reform was approved by the European Parliament on 7 July 2026 (646 votes to 12). Compensation amounts are UNCHANGED and the 3-hour trigger was kept — airlines had lobbied to raise it to 5 hours and did not succeed. It adds a 9-month deadline to file a claim, plus rules on family seating, disability protection and what a fare must include.",
+          "status": "Passed but NOT yet in force — expected second half of 2027. Until then the rules above are what apply.",
+          "sourceUrl": "https://www.flight-delayed.com/en/news/2026/06/12/eu-air-passenger-rights-reform-agreement"
+        }
+      ]
+    },
+    {
+      "id": "uk",
+      "label": "United Kingdom (UK261)",
+      "appliesWhen": "Departing a UK airport on any airline, or arriving in the UK on a UK or EU airline.",
+      "status": "in-force",
+      "entitlements": [
+        {
+          "trigger": "You arrive 3+ hours late, or your flight is cancelled with less than 14 days' notice",
+          "entitlement": "Retained EU261 in UK law, with sums fixed in sterling: £220 for flights under 1,500 km · £350 for 1,500–3,500 km · £520 for over 3,500 km. Duty of care mirrors the EU rules.",
+          "citation": "The Air Passenger Rights and Air Travel Organisers' Licensing (Amendment) (EU Exit) Regulations 2019",
+          "sourceUrl": "https://www.caa.co.uk/passengers/resolving-travel-problems/delays-cancellations/delays/"
+        }
+      ],
+      "pending": []
+    },
+    {
+      "id": "ca",
+      "label": "Canada (APPR)",
+      "appliesWhen": "Any flight to, from, or within Canada.",
+      "status": "in-force",
+      "entitlements": [
+        {
+          "trigger": "You arrive late for reasons within the airline's control",
+          "entitlement": "Large airlines: CAD 400 for a 3–6 hour delay, CAD 700 for 6–9 hours, CAD 1,000 for 9 hours or more. Small airlines pay CAD 125 / 250 / 500. Nothing is owed if the cause was outside the airline's control or required for safety.",
+          "citation": "Air Passenger Protection Regulations, SOR/2019-150",
+          "sourceUrl": "https://otc-cta.gc.ca/eng/air-passenger-protection-regulations-highlights"
+        }
+      ],
+      "pending": []
+    }
+  ]
+}

@@ -39,3 +39,11 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Keep the template
+!.env.local.example
+
+# Raw BTS monthly archives — 1.2GB of source data. The pipeline output
+# (data/*.json) is committed instead; scripts/ can regenerate raw from
+# transtats.bts.gov if needed.
+data/raw/
